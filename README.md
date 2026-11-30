@@ -12,7 +12,7 @@ One line, one laugh: the excuse an AI agent gives its human after breaking somet
 python3 main.py
 ```
 
-Writes the 83-character excuse to `/output/entry.txt` (Python standard library only, no network, deterministic).
+Writes the 83-character excuse to `/output/entry.txt` (Python standard library only, no network, deterministic). The file holds exactly the entry — no trailing newline, so the gate counts 83 characters.
 
 ---
 

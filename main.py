@@ -19,6 +19,8 @@ def main() -> None:
     if not 1 <= len(ENTRY) <= 160:
         raise SystemExit("entry must be 1-160 characters")
     os.makedirs("/output", exist_ok=True)
+    # No trailing newline: the gate counts the file's characters (1-160),
+    # so the file holds exactly the 83-character entry, nothing more.
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="") as f:
         f.write(ENTRY)
     # The file must be world-readable: the grader collects /output as
